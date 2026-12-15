@@ -1,5 +1,7 @@
 # Blind Top 10
 
+**▶ Play it: [blind-top10.vercel.app](https://blind-top10.vercel.app)**
+
 Spin, and lock each title into your top 10 before you see what comes next.
 
 - Paste as many movies and series as you like; duplicates are removed and posters are found automatically (Wikipedia and TVmaze).
@@ -21,4 +23,6 @@ then visit http://localhost:8000.
 
 ## Deploy
 
-GitHub Pages: Settings → Pages → Build and deployment → Source: **Deploy from a branch** → Branch: **main**, folder **/ (root)**.
+Hosted on [Vercel](https://blind-top10.vercel.app). Every push to `main` goes live automatically within a few seconds.
+
+To host your own copy, import this repository in Vercel with **Framework Preset: Other** and no build command. It's a single static `index.html`, so any static host works.
